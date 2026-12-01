@@ -92,6 +92,9 @@
   Northeast Fisheries Science Center. (2025). *2025 Atlantic Sea Scallop Resource Survey Report*. NOAA Fisheries Ecosystems Surveys Branch.  
   [https://repository.library.noaa.gov/view/noaa/72263](https://repository.library.noaa.gov/view/noaa/72263)
 
+* **2026 Sea Scallop Resource Survey Report**  
+  Northeast Fisheries Science Center. (2026). *2026 Atlantic Sea Scallop Resource Survey Report*. NOAA Fisheries Ecosystems Surveys Branch.  
+  [https://repository.library.noaa.gov/view/noaa/76798](https://repository.library.noaa.gov/view/noaa/76798)
 ---
 
 ## 3. Cruise Results
